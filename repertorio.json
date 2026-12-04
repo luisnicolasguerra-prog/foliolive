@@ -1,12 +1,12 @@
 {
  "formato": 1,
- "actualizado": "2026-12-04T19:14:23.451Z",
+ "actualizado": "2026-12-04T19:15:38.395Z",
  "activo": "r1",
  "canciones": [
   {
    "id": "c1",
-   "titulo": "Chucaro",
-   "letra": ""
+   "titulo": "para los ojos más bellos ",
+   "letra": "Lunita, alúmbrame con tus destellos\nY ayúdame a encontrar los ojos tan bellos\nLunita, ayúdame, que sueño con ellos\n\nApenitas los vi, ardió en mi pecho\nLa llama de un amor que estaba durmiendo\nLo despertó el fulgor de unos ojos negros\n\n¿Qué haremos para estar por siempre unidos\nSi Dios nos hizo andar distintos caminos?\n¿Por qué tiene que ser tan cruel el destino?\n\nY cuando sola estés por mis recuerdos\nNo te olvides, mi bien, que mucho te quiero\nY esperándote están mis brazos abiertos\n\nSon tus ojos, mujer, los que amo tanto\nNo los quisiera ver nublados de llanto\nQue me entristezco y, hoy, es triste mi canto\n\nDios quiera que al final de nuestras vidas\nPodamos, corazón, cerrar las heridas\nQue nos dejó a los dos tu ausencia y la mía\n\nY para unirnos más, un tierno niño\nMoreno como vos, de miel, leche y trigo\nEl fruto del amor y tanto cariño\n\nY cuando sola estés por mis recuerdos\nNo te olvides, mi bien, que mucho te quiero\nY esperándote están mis brazos abiertos"
   },
   {
    "id": "c2",
@@ -82,11 +82,6 @@
    "id": "c16",
    "titulo": "Cuando me abandones",
    "letra": ""
-  },
-  {
-   "id": "cmx9d3inz8do4",
-   "titulo": "para los ojos más bellos ",
-   "letra": "Lunita, alúmbrame con tus destellos\nY ayúdame a encontrar los ojos tan bellos\nLunita, ayúdame, que sueño con ellos\n\nApenitas los vi, ardió en mi pecho\nLa llama de un amor que estaba durmiendo\nLo despertó el fulgor de unos ojos negros\n\n¿Qué haremos para estar por siempre unidos\nSi Dios nos hizo andar distintos caminos?\n¿Por qué tiene que ser tan cruel el destino?\n\nY cuando sola estés por mis recuerdos\nNo te olvides, mi bien, que mucho te quiero\nY esperándote están mis brazos abiertos\n\nSon tus ojos, mujer, los que amo tanto\nNo los quisiera ver nublados de llanto\nQue me entristezco y, hoy, es triste mi canto\n\nDios quiera que al final de nuestras vidas\nPodamos, corazón, cerrar las heridas\nQue nos dejó a los dos tu ausencia y la mía\n\nY para unirnos más, un tierno niño\nMoreno como vos, de miel, leche y trigo\nEl fruto del amor y tanto cariño\n\nY cuando sola estés por mis recuerdos\nNo te olvides, mi bien, que mucho te quiero\nY esperándote están mis brazos abiertos"
   }
  ],
  "repertorios": [
@@ -95,6 +90,7 @@
    "nombre": "Mi repertorio",
    "canciones": [
     "c1",
+    "c2",
     "c3",
     "c4",
     "c5",
@@ -108,8 +104,7 @@
     "c13",
     "c14",
     "c15",
-    "c16",
-    "cmx9d3inz8do4"
+    "c16"
    ]
   }
  ]
