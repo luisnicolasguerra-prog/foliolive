@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "actualizado": "2026-12-04T19:52:52.986Z",
+ "actualizado": "2026-12-04T19:54:15.244Z",
  "activo": "r1",
  "canciones": [
   {
@@ -87,6 +87,11 @@
    "id": "cmx9ebdou03tx",
    "titulo": "zamba por vos ",
    "letra": "Yo no canto por vos\nTe canta la zamba\nY dice al cantar\nNo te puedo olvidar\nNo te puedo olvidar\n\nYo no canto por vos\nTe canta la zamba\nY cantando así\nCanta para mí\nCanta para mí\n\nZambita cantá\nNo la esperes más\nTenés que pensar que si no volvió\nEs porque ya te olvidó\nPerfumá esa flor\nQue se marchitó\nQue se marchitó\n\nYo tuve un amor\nLo dejé esperando\nY, cuando volví\nNo lo conocí\nNo lo conocí\n\nDijo que tal vez\nMe estuviera amando\nMe miró y se fue\nSin decir por qué\nSin decir por qué"
+  },
+  {
+   "id": "cmx9eizm0j0kz",
+   "titulo": "dejame que me vaya",
+   "letra": "Aunque me duela el alma\nY se me quiebre el pecho\nDéjame que me vaya\nA olvidarme tus besos\nDéjame que me vaya\nA olvidarme tus besos\n\nA dónde iré no importa\nNo intentes detenerme\nTotal, sabes de sobra\nQue, en vano, fue quererte\nTotal, sabes de sobra\nQue, en vano, fue quererte\n\nNo creo en tus promesas\nNo me hagas juramentos\nNi bien tu voz los suelta\nYa se los lleva el viento\nNi bien tu voz los suelta\nYa se los lleva el viento\n\nSiempre en el corazón\nGuardo una chacarera\nDéjame que me vaya\nY que con ella muera\nDéjame que me vaya\nY que con ella muera\n\nVamos, Toti\n\nAunque me duela el alma\nTan solo pienso en irme\nNo quiero andar mañana\nCrucificado y triste\nNo quiero andar mañana\nCrucificado y triste\n\nDel hueco de tus manos\nBlancas como el azucar\nBebí los desengaños\nProbé las amarguras\nBebí los desengaños\nProbé las amarguras\n\nLa miel que vos me diste\nNo estaba hecha de flores\nDe algún rencor hiciste\nLa miel de tus amores\nDe algún rencor hiciste\nLa miel de tus amores\n\nSiempre en el corazón\nGuardo una chacarera\nDéjame que me vaya\nY que con ella muera\nDéjame que me vaya\nY que con ella muera"
   }
  ],
  "repertorios": [
@@ -95,22 +100,8 @@
    "nombre": "Mi repertorio",
    "canciones": [
     "c1",
-    "c2",
-    "c3",
-    "c4",
-    "c5",
-    "c6",
-    "c7",
-    "c8",
-    "c9",
-    "c10",
-    "c11",
-    "c12",
-    "c13",
-    "c14",
-    "c15",
-    "c16",
-    "cmx9ebdou03tx"
+    "cmx9ebdou03tx",
+    "cmx9eizm0j0kz"
    ]
   }
  ]
