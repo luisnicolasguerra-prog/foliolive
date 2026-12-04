@@ -1,0 +1,111 @@
+{
+ "formato": 1,
+ "actualizado": "2026-12-04T18:30:00.000Z",
+ "activo": "r1",
+ "canciones": [
+  {
+   "id": "c1",
+   "titulo": "Chucaro",
+   "letra": ""
+  },
+  {
+   "id": "c2",
+   "titulo": "Atamisqueña",
+   "letra": ""
+  },
+  {
+   "id": "c3",
+   "titulo": "Sufrido",
+   "letra": ""
+  },
+  {
+   "id": "c4",
+   "titulo": "Zamba por vos",
+   "letra": ""
+  },
+  {
+   "id": "c5",
+   "titulo": "Para cantar he nacido",
+   "letra": ""
+  },
+  {
+   "id": "c6",
+   "titulo": "El olvidao",
+   "letra": ""
+  },
+  {
+   "id": "c7",
+   "titulo": "Pajaro campana",
+   "letra": ""
+  },
+  {
+   "id": "c8",
+   "titulo": "Zamba del carnaval",
+   "letra": ""
+  },
+  {
+   "id": "c9",
+   "titulo": "Zamba de alberdi",
+   "letra": ""
+  },
+  {
+   "id": "c10",
+   "titulo": "Alma rezabaile",
+   "letra": ""
+  },
+  {
+   "id": "c11",
+   "titulo": "Dejame que me vaya",
+   "letra": ""
+  },
+  {
+   "id": "c12",
+   "titulo": "Luna tucumana",
+   "letra": ""
+  },
+  {
+   "id": "c13",
+   "titulo": "La nochera",
+   "letra": ""
+  },
+  {
+   "id": "c14",
+   "titulo": "Corralero",
+   "letra": ""
+  },
+  {
+   "id": "c15",
+   "titulo": "Zamba para olvidar",
+   "letra": ""
+  },
+  {
+   "id": "c16",
+   "titulo": "Cuando me abandones",
+   "letra": ""
+  }
+ ],
+ "repertorios": [
+  {
+   "id": "r1",
+   "nombre": "Mi repertorio",
+   "canciones": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7",
+    "c8",
+    "c9",
+    "c10",
+    "c11",
+    "c12",
+    "c13",
+    "c14",
+    "c15",
+    "c16"
+   ]
+  }
+ ]
+}

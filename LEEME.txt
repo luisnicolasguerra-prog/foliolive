@@ -1,0 +1,57 @@
+FolioLive - Guía de instalación
+================================
+
+La app necesita estar una vez en internet (gratis, con GitHub Pages).
+Después cada teléfono la guarda y funciona sin señal.
+
+1) PUBLICARLA (una sola vez, desde la PC)
+  a. Creá una cuenta en https://github.com
+  b. Botón "+" > New repository. Nombre: foliolive. Marcá "Public". Create.
+  c. En el repositorio: "uploading an existing file". Descomprimí el ZIP y
+     arrastrá TODOS los archivos de adentro (no la carpeta). Commit changes.
+  d. Settings > Pages > Source: "Deploy from a branch" > Branch: main, / (root) > Save.
+  e. Esperá unos minutos. Tu app queda en:
+       https://TU-USUARIO.github.io/foliolive/
+
+2) CREAR LA CLAVE PARA PUBLICAR (solo vos)
+  a. GitHub > tu foto > Settings > Developer settings >
+     Personal access tokens > Fine-grained tokens > Generate new token.
+  b. Repository access: "Only select repositories" > foliolive.
+  c. Permissions > Repository permissions > Contents: "Read and write".
+  d. Elegí el vencimiento, generá y copiá la clave.
+  e. Abrí https://TU-USUARIO.github.io/foliolive/editor.html
+     > Configurar > usuario, repositorio y clave.
+  No compartas la clave. Cuando venza, generás otra igual.
+
+3) CARGAR LAS LETRAS
+  - En el editor, elegí cada canción y pegá su letra.
+  - O "Importar .txt": un archivo por canción, el nombre del archivo es el título.
+  - Tocá "Publicar para todos". Sin publicar, los músicos no ven nada.
+
+4) INSTALAR EN CADA CELULAR (con wifi, una vez)
+  - Android: abrir el enlace en Chrome > menú ⋮ > "Instalar app"
+    (o "Agregar a la pantalla principal").
+  - iPhone: abrir en Safari > Compartir > "Agregar a inicio".
+  - Abrir la app desde el ícono. En iPhone, ahí tocar Menú > Actualizar.
+
+5) ANTES DE CADA SHOW
+  - Vos: armás el repertorio en el editor, marcás
+    "Este es el que ven los músicos" y publicás.
+  - Músicos: con wifi, Menú > Actualizar repertorio.
+  - Probá en modo avión que abra y que estén las canciones.
+
+EN EL ESCENARIO
+  - Deslizar a la izquierda: siguiente. A la derecha: anterior.
+  - Botón ◧: oculta o muestra la lista.
+  - Pedales Bluetooth que envían flechas o AvPág/RePág sirven para pasar.
+  - Subí el brillo y activá "No molestar" (la app no puede bloquear llamadas).
+  - La pantalla se mantiene encendida si el navegador lo permite;
+    el ahorro de batería puede impedirlo.
+
+PARA TENER EN CUENTA
+  - Con un repositorio público, cualquiera que tenga el enlace puede ver las letras.
+  - No borres los datos de navegación del sitio: ahí se guarda el repertorio.
+  - Si más adelante volvés a subir los archivos de la app, NO subas
+    repertorio.json (pisaría tus letras), y cambiá 'foliolive-v1' por
+    'foliolive-v2' en sw.js.
+  - Hacé copias con "Descargar copia".

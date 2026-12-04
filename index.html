@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#000000">
+<title>FolioLive</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+  <aside>
+    <button id="btnMenu" type="button">☰ Menú</button>
+    <ol id="lista"></ol>
+  </aside>
+  <main>
+    <header>
+      <button id="btnLista" type="button" aria-label="Mostrar u ocultar la lista">◧</button>
+      <div class="cab"><h1 id="titulo"></h1><div id="sigue"></div></div>
+      <span id="pos"></span>
+    </header>
+    <div id="caja"><div id="letra"></div></div>
+  </main>
+</div>
+<dialog id="menu">
+  <label for="selRep">Repertorio</label>
+  <select id="selRep"></select>
+  <button id="btnActualizar" type="button" class="verde">Actualizar repertorio (con wifi)</button>
+  <p id="estado"></p>
+  <label class="check"><input type="checkbox" id="chkMono"> Letra de ancho fijo (para alinear acordes)</label>
+  <button id="btnCompleta" type="button">Pantalla completa</button>
+  <a href="editor.html">Abrir editor</a>
+  <button id="btnCerrar" type="button">Volver</button>
+  <p class="firma">by Luis Nicolas Guerra</p>
+</dialog>
+<div id="aviso" role="status"></div>
+<script src="comun.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
