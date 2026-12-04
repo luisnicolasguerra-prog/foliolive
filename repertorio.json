@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "actualizado": "2026-12-04T19:50:40.483Z",
+ "actualizado": "2026-12-04T19:51:14.591Z",
  "activo": "r1",
  "canciones": [
   {
@@ -95,22 +95,8 @@
    "nombre": "Mi repertorio",
    "canciones": [
     "c1",
-    "c2",
-    "c3",
-    "c4",
-    "c5",
-    "c6",
-    "c7",
-    "c8",
-    "c9",
-    "c10",
-    "c11",
-    "c12",
-    "c13",
-    "c14",
-    "c15",
-    "c16",
-    "cmx9ebdou03tx"
+    "cmx9ebdou03tx",
+    "c11"
    ]
   }
  ]
